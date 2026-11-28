@@ -69,8 +69,13 @@ export default function ContactMe() {
         </Row>
       ))}
       <Row label="RESUME">
-        <a href="#contact" className="text-[15px] hover:text-accent">
-          No updated resume yet
+        <a
+          href="/JonBernabe-resume.pdf"
+          target="_blank"
+          rel="noopener"
+          className="text-[15px] hover:text-accent"
+        >
+          View PDF ↗
         </a>
       </Row>
       <button

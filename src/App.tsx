@@ -9,6 +9,7 @@ import ContactMe from "./Components/Page/ContactMe/ContactMe";
 import Projects from "./Components/Page/Projects/Projects";
 import Skills from "./Components/Page/Skills/Skills";
 import WorkExp from "./Components/Page/WorkExp/WorkExp";
+import SnakeWindow from "./Components/Container/SnakeWindow";
 import type { SectionId } from "./Components/Page/sections";
 import { navigateToSection, useHashSection } from "./hooks/useHashSection";
 
@@ -94,6 +95,7 @@ function App() {
       <Panel section={panel.id} open={panel.open} onClose={closePanel}>
         <Page />
       </Panel>
+      <SnakeWindow />
     </>
   );
 }
